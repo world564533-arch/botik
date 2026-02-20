@@ -1,0 +1,28 @@
+node_modules/
+dist/
+coverage/
+*.log
+.DS_Store
+
+# Environments and secrets
+.env*
+backend/.env*
+miniapp/.env*
+!.env.example
+!backend/env.example
+!miniapp/.env.example
+
+# Build artifacts
+backend/dist/
+miniapp/dist/
+backend/node_modules/
+miniapp/node_modules/
+
+# Runtime/server artifacts
+tmp/
+backend/tmp/
+*.pid
+
+# Local tools and platform folders
+.vercel/
+whisper-local/
